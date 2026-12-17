@@ -1,100 +1,82 @@
-# NEXO — Creator Workspace (0.4.0)
+# NEXO
 
-Python / PySide6 desktop workspace for Markdown notes, project boards, mind maps,
-people profiles, reminders and a compact Windows overlay.
+**Your workspace. Your flow.**
 
-## Run
-```bat
-py -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-pip install keyboard
-python main.py
-```
+NEXO is a personal workspace for notes, tasks, ideas, and everyday planning. It brings essential tools together in one environment, helping you spend less time switching between apps and more time getting things done.
 
-## Build Windows EXE
-Run `build.bat`, or use:
-```bat
-pip install pyinstaller
-pyinstaller --noconfirm --clean --windowed --name NEXO --icon assets\nexo.ico --add-data "assets;assets" main.py
-```
-The build is created in `dist/NEXO/`.
+> Less chaos. More flow.
 
-## Branding
-The application icon is in `assets/nexo.ico`; PNG and SVG source files are included.
-Run `build.bat` on Windows to package the desktop application.
+---
 
-## Main features
-- Persistent file explorer on the left; open files as tabs and reopen the explorer from the top bar.
-- Markdown editor with visible gray heading markers, heading typography, automatic list continuation, Preview and Split view.
-- Notes auto-save while typing.
-- Independent `.nexo-board` files: each board owns its columns and tasks.
-- Kanban columns can be created, renamed and deleted; cards move by drag-and-drop and edit on double-click.
-- `.nexo-map` graph editor: movable/resizable nodes, node colors, context-menu creation/deletion, port-to-port links and configurable link styles; map changes auto-save.
-- People profiles and social link recognition (VK, Telegram, Discord).
-- System tray reminders and configurable global shortcut, with an application icon.
-- Overlay with a persistent control dock, independently toggled floating panels, screen dimming, inline task editing and persistent Quick Notes.
-- Quick Notes file is created automatically and configured in Settings.
-- Right-click a board in the explorer and choose **Pin to overlay** to select the board shown in Next Tasks.
+## Features
 
-## Storage
-The database is in `%APPDATA%/NEXO/nexo.db`.
-The workspace defaults to `Documents/NEXO Workspace`.
-Markdown notes remain ordinary `.md` files. NEXO project boards and maps use `.nexo-board` and `.nexo-map`.
-Quick Notes are stored in a Markdown file; its path can be configured in Settings.
+### Notes
+- Create and edit text notes.
+- Markdown support with a formatted preview.
+- Automatic saving of changes.
+- Quick access to notes through Quick Notes.
 
-## Compatibility notes
-Windows 10/11 is the target platform. The global shortcut uses the optional `keyboard`
-package; some systems may require elevated permissions. Qt GUI behavior, global hotkeys,
-multi-monitor dimming and PyInstaller output should be verified on the target Windows
-machine. The source has been syntax-checked, but this environment does not have PySide6
-installed for an end-to-end GUI launch test.
+### Boards & Tasks
+- Organize tasks across dedicated boards.
+- Create, edit, and delete tasks.
+- Keep track of ongoing work and progress.
+- Set dates and reminder times.
+- Quickly add tasks through Next Tasks.
 
+### Mind Maps
+- Visually organize ideas and concepts.
+- Create and move nodes.
+- Connect related elements.
+- Edit and remove connections.
 
-## 0.4.2 — overlay, notes, mind maps
+### Overlay
+- A floating quick-access panel that stays available over your desktop.
+- Open useful tools without switching to the main application window.
+- Access additional panels for tasks and workspace content.
+- Use a timer and independently positionable controls.
 
-- Next Tasks now has a five-row viewport with scrolling; Edit controls remain fully visible.
-- Overlay panels can be dragged from their header and remember their last positions.
-- Quick Notes and an open Markdown editor synchronize file changes through filesystem watchers.
-- Mind-map links use persisted connection ports and orthogonal routing; full viewport redraw prevents drag trails.
-- Mind-map and task colors use eight presets plus an Advanced color picker.
-- File-tree context menus can create notes, boards, and mind maps; file types have distinct icons.
-- Added a countdown / stopwatch panel with optional compact floating display.
-- Task deadlines use a calendar/time picker and animated in-app notifications can be disabled in Settings.
+### Reminders & Settings
+- Task reminders.
+- Customizable application and interface settings.
+- Language selection.
+- Options for supported desktop notifications.
 
+---
 
-## 0.4.3 — final polish
+## Design & Experience
 
-- Timer controls and the compact floating clock are now separate windows with independent saved positions; the floating clock can be dragged.
-- Next Tasks polls the task database and refreshes when a task is edited from the main board.
-- Markdown horizontal rules (`---`, `***`, `___`) render as a line in the editor while keeping Markdown source intact.
-- Overlay dimmer uses a dedicated topmost transparent input-pass-through window and reappears when panels are reopened.
-- Added independent setting for native Windows notifications.
-- Deadline controls split date and time into separate fields.
-- Mind-map connections can be selected, edited from their context menu, and deleted with Delete / Backspace.
-- Added startup splash with app icon, version, and ArtProgs copyright.
-- File context menu now separates empty-space creation actions from selected-file actions; Markdown files can be attached to Quick Notes.
-- Added pinned mind-map tree and compact file browser / preview panels to the overlay.
+NEXO features a dark graphite interface with carefully placed green accents. Its design focuses on quick access, clear organization, and reducing unnecessary steps.
 
+The application is continuously evolving, with new features, usability improvements, and fixes introduced in future releases.
 
-### Build on Windows with PyInstaller
+---
 
-From the project root (the folder containing `main.py`):
+## System Requirements
 
-```bat
-python -m pip install -r requirements.txt
-python -m pip install pyinstaller
-pyinstaller --noconfirm --clean --windowed --name NEXO --icon "assets\\nexo.ico" --add-data "assets;assets" --add-data "VERSION;." main.py
-```
+- **Platform:** Windows.
+- **Internet connection:** Not required for the application's core functionality. An internet connection may be needed to download updates or external resources.
+- **Distribution:** Use the installer or portable build provided in the project's Releases section.
 
-The folder build is written to `dist\\NEXO\\`. The included `build.bat` runs these steps automatically.
+Exact system requirements and supported Windows versions may vary by release and are described alongside each version.
 
+---
 
-## 0.4.4 — final fixes
+## Download
 
-- Overlay dimmer is restacked behind all visible overlay panels and the toolbar, including when panels are opened one by one.
-- Ctrl+R reloads the active file; unsaved Markdown edits require confirmation before they are discarded.
-- Added English / Russian language selection in Settings and localized the settings dialog, overlay controls, task dialog, board actions, splash version label, and key file menus. Restart NEXO after changing the language.
-- Creating, editing, and deleting Next Tasks now immediately refreshes the matching open board tab.
-- Deadline notifications use the task's saved card color for their accent.
-- Notification lifetime is now driven by the same progress timer shown in the notification, so the toast cannot disappear before its progress indicator completes.
+Get the latest version of NEXO from the project's **Releases** page.
+
+Before installing, review the release notes and download files only from the project's official release page.
+
+---
+
+## Feedback & Support
+
+Found a bug, ran into an issue, or have an idea for an improvement? Open an Issue in the project's repository, if issue reporting is enabled.
+
+---
+
+## About
+
+NEXO is an independent project built around one idea: bring notes, planning, and quick-access tools together in a single, practical workspace.
+
+**NEXO — Your workspace. Your flow.**

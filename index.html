@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b100d">
+  <meta name="description" content="NEXO — единое рабочее пространство для заметок, задач, mind maps и быстрых инструментов.">
+  <meta property="og:title" content="NEXO — Your workspace. Your flow.">
+  <meta property="og:description" content="Заметки, задачи, идеи и инструменты — в одном пространстве.">
+  <meta property="og:type" content="website">
+  <title>NEXO — Your workspace. Your flow.</title>
+  <link rel="icon" type="image/png" href="assets/nexo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="NEXO home">
+      <img src="assets/nexo.svg" alt="" class="brand-mark">
+      <span>NEXO</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#features">Возможности</a>
+      <a href="#workflow">Как это работает</a>
+      <a href="#about">О проекте</a>
+    </nav>
+    <div class="top-actions">
+      <a class="github-link" id="github-link" href="#" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      <a class="button button-small button-primary" href="#download">Скачать <span>↓</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PERSONAL WORKSPACE · WINDOWS</div>
+        <h1>Меньше хаоса.<br><span>Больше потока.</span></h1>
+        <p class="hero-text">Заметки, задачи, идеи и инструменты — собраны в одном рабочем пространстве. NEXO помогает держать мысли в порядке и превращать их в действия.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#download">Получить NEXO <span>↓</span></a>
+          <a class="button button-ghost button-large" href="#features">Изучить возможности <span>↘</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-dot"></span><span id="version-label">Текущая версия: 0.4.4</span><span class="meta-divider">·</span><span>В разработке</span></div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная иллюстрация рабочего пространства NEXO">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="app-window">
+          <div class="window-top"><div class="window-dots"><b></b><b></b><b></b></div><span>nexo / workspace</span><span class="window-status">● ACTIVE</span></div>
+          <div class="window-body">
+            <aside class="mock-sidebar"><div class="mock-logo"><img src="assets/nexo.svg" alt=""> <b>NEXO</b></div><div class="side-line active">▦ <span>Workspace</span></div><div class="side-line">▤ <span>Notes</span></div><div class="side-line">◇ <span>Mind Maps</span></div><div class="side-line">☷ <span>Boards</span></div><div class="side-line">◷ <span>Quick tools</span></div><div class="side-bottom">PERSONAL SPACE</div></aside>
+            <div class="mock-content"><div class="mock-heading"><div><small>MONDAY, 17 DECEMBER</small><h3>Good evening.</h3></div><div class="avatar">N</div></div>
+              <div class="mock-stats"><div class="stat-card"><span>OPEN TASKS</span><strong>08</strong><i>↗ This week</i></div><div class="stat-card"><span>QUICK NOTES</span><strong>12</strong><i>● Up to date</i></div></div>
+              <div class="mock-board"><div class="mock-board-head"><b>Next Tasks</b><span>VIEW ALL ↗</span></div><div class="task-row"><span class="task-check"></span><span>Plan the next release</span><em>Today</em></div><div class="task-row"><span class="task-check checked">✓</span><span class="muted-task">Refine workspace layout</span><em>Done</em></div><div class="task-row"><span class="task-check"></span><span>Collect new ideas</span><em>Tomorrow</em></div></div>
+              <div class="mock-footer"><span>✦ Your workspace, in flow</span><span>v0.4.4</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-chip chip-notes"><span class="chip-icon">▤</span><span><b>Notes</b><small>Capture an idea</small></span></div>
+        <div class="float-chip chip-focus"><span class="chip-icon">◷</span><span><b>Stay focused</b><small>One thing at a time</small></span></div>
+      </div>
+      <div class="scroll-hint"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="ticker" aria-label="Возможности NEXO"><div class="ticker-track"><span>NOTES</span><b>✳</b><span>TASK BOARDS</span><b>✳</b><span>MIND MAPS</span><b>✳</b><span>QUICK OVERLAY</span><b>✳</b><span>YOUR WORKFLOW</span><b>✳</b><span>NOTES</span><b>✳</b><span>TASK BOARDS</span><b>✳</b><span>MIND MAPS</span><b>✳</b><span>QUICK OVERLAY</span><b>✳</b></div></section>
+
+    <section class="section wrap" id="features">
+      <div class="section-heading"><div><div class="eyebrow">ONE SPACE. MANY POSSIBILITIES.</div><h2>Всё важное — <span>под рукой.</span></h2></div><p>NEXO объединяет инструменты, между которыми обычно приходится постоянно переключаться.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-top"><span class="feature-number">01 / NOTES</span><span class="feature-symbol">▤</span></div><div class="feature-visual notes-visual"><div class="paper"><div class="paper-label">QUICK NOTE / 001</div><div class="paper-title">Ideas become<br><i>something real.</i></div><div class="paper-line w-90"></div><div class="paper-line w-70"></div><div class="paper-line w-80"></div><div class="paper-tag">MARKDOWN SUPPORTED</div></div></div><h3>Заметки без лишнего</h3><p>Быстро фиксируй мысли, работай с Markdown и возвращайся к идеям, когда они нужны.</p></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-number">02 / BOARDS</span><span class="feature-symbol">☷</span></div><div class="mini-kanban"><div class="mini-column"><b>TO DO</b><i></i><i></i></div><div class="mini-column"><b>IN PROGRESS</b><i></i><i></i></div><div class="mini-column"><b>DONE</b><i></i></div></div><h3>Задачи, которые движутся</h3><p>Организуй дела на досках и следи за прогрессом.</p></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-number">03 / MIND MAPS</span><span class="feature-symbol">◇</span></div><div class="mind-visual"><div class="mind-center">IDEA</div><div class="mind-node n1"></div><div class="mind-node n2"></div><div class="mind-node n3"></div><div class="mind-node n4"></div><svg viewBox="0 0 300 150" preserveAspectRatio="none"><path d="M150 75 L65 35 M150 75 L238 35 M150 75 L65 118 M150 75 L238 118"/></svg></div><h3>Мысли обретают структуру</h3><p>Связывай идеи, выстраивай планы и смотри на проект целиком.</p></article>
+        <article class="feature-card feature-wide"><div class="wide-copy"><div class="feature-top"><span class="feature-number">04 / OVERLAY</span><span class="feature-symbol">◫</span></div><h3>Рабочее пространство<br>поверх рабочего стола</h3><p>Быстрый доступ к нужным панелям и инструментам, не теряя контекст текущей работы.</p></div><div class="overlay-visual"><div class="overlay-back"></div><div class="overlay-panel"><div class="overlay-head"><span>NEXO / QUICK ACCESS</span><b>•••</b></div><div class="overlay-widget"><span>FOCUS TIMER</span><strong>24:58</strong><i></i></div><div class="overlay-widget short"><span>NEXT TASK</span><b>Finish the concept</b></div></div><div class="overlay-tab">N</div></div></article>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="workflow"><div class="wrap workflow-inner"><div class="eyebrow">A CLEARER WAY TO WORK</div><h2>От первой мысли<br>до <span>готового результата.</span></h2><div class="steps"><div class="step"><b>01</b><div class="step-icon">✎</div><h3>Запиши</h3><p>Сохрани идею, пока она не потерялась.</p></div><div class="step"><b>02</b><div class="step-icon">◇</div><h3>Продумай</h3><p>Разложи её на части и найди связи.</p></div><div class="step"><b>03</b><div class="step-icon">☷</div><h3>Действуй</h3><p>Преврати план в понятные задачи.</p></div><div class="step"><b>04</b><div class="step-icon">↗</div><h3>Доведи до конца</h3><p>Двигайся вперёд и держи фокус.</p></div></div></div></section>
+
+    <section class="download-section wrap" id="download"><div class="download-card"><div class="download-orb"></div><div class="download-copy"><div class="eyebrow"><span class="pulse"></span> GET STARTED WITH NEXO</div><h2>Готов навести<br><span>порядок?</span></h2><p>Скачай актуальную версию NEXO и собери своё рабочее пространство.</p><div class="download-actions"><a class="button button-primary button-large" id="download-button" href="#" target="_blank" rel="noreferrer">Скачать для Windows <span>↓</span></a><a class="text-link" id="releases-link" href="#" target="_blank" rel="noreferrer">Все версии и изменения ↗</a></div><div class="download-note" id="download-note">Windows · GitHub Releases · Бесплатно</div></div><div class="download-art"><div class="download-ring"></div><img src="assets/nexo.svg" alt="NEXO logo"></div></div></section>
+
+    <section class="about wrap" id="about"><div class="about-mark"><img src="assets/nexo.svg" alt="NEXO"></div><div><div class="eyebrow">BUILT WITH PURPOSE</div><h2>Не ещё один инструмент.<br><span>Твоё пространство.</span></h2><p>NEXO — независимый проект, который развивается итерация за итерацией. Мы делаем его полезнее, удобнее и внимательнее к деталям.</p><a class="text-link" id="about-github" href="#" target="_blank" rel="noreferrer">Следить за разработкой на GitHub ↗</a></div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top"><img src="assets/nexo.svg" class="brand-mark" alt=""><span>NEXO</span></a><span>YOUR WORKSPACE. YOUR FLOW.</span><span>© <span id="year"></span> NEXO PROJECT</span></div></footer>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>
