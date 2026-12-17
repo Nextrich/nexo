@@ -7,5 +7,5 @@
 window.NEXO_CONFIG = {
   githubOwner: "Nextrich",
   githubRepo: "nexo",
-  fallbackVersion: "0.4.4"
+  fallbackVersion: "0.4.5"
 };
